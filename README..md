@@ -1,7 +1,4 @@
-# Consultas Hospitalares MongoDB
-
-Este repositório contém exemplos de consultas MongoDB aplicadas a dados hospitalares, incluindo consultas, internações, receituários, médicos, pacientes e enfermeiros.
-
+# Consultas 
 ---
 
 ## 1. Todos os dados e valor médio das consultas do ano de 2020 sob convênio
